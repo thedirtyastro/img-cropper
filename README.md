@@ -52,7 +52,12 @@ The first cropped image is intentionally saved twice: once as `banner.webp` and 
 
 ### Installation
 
-1. Download `crop_webp_tool.html`.
+1. Download `crop_webp_tool.html`, or clone the repository:
+
+   ```bash
+   git clone https://github.com/thedirtyastro/img-cropper.git
+   ```
+
 2. Save it anywhere on your computer.
 3. Open the file in your web browser.
 4. Select the images you want to process.
@@ -117,3 +122,5 @@ The JSZip library is loaded from a CDN, so an internet connection is required fo
 
 **Crop & WebP Tool**  
 Simple image cropping. Consistent aspect ratios. Lightweight WebP exports.
+
+For faster batch processing, see [crop-studio-next](https://github.com/thedirtyastro/crop-studio-next).
